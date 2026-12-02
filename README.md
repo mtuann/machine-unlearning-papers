@@ -2,7 +2,7 @@
 
 Removing the influence of specific data from trained models: exact and approximate unlearning, evaluation and LLM unlearning.
 
-**371 papers with code** out of 3,904 indexed · updated **November 28, 2026** · **[Browse and search all papers →](https://mtuann.github.io/papers/?topic=unlearning)**
+**373 papers with code** out of 3,933 indexed · updated **December 02, 2026** · **[Browse and search all papers →](https://mtuann.github.io/papers/?topic=unlearning)**
 
 **More lists:** [LLM Serving](https://github.com/mtuann/llm-serving-papers) · [RAG](https://github.com/mtuann/rag-papers) · [Agent CDN](https://github.com/mtuann/agent-cdn-papers) · [Backdoor Learning](https://github.com/mtuann/backdoor-ai-resources) · [Federated Learning](https://github.com/mtuann/federated-learning-updated-papers)
 
@@ -10,6 +10,8 @@ Removing the influence of specific data from trained models: exact and approxima
 
 | Date | Paper | Venue | Code |
 |---|---|---|---|
+| 2026-11-30 | [One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models](https://arxiv.org/abs/2612.00112)<br><sub>Łukasz Lenkiewicz, Wojciech Gromski, Kamil Rafał Deja et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/genwro-ai/ring?style=flat&label=%E2%98%85)](https://github.com/genwro-ai/ring) |
+| 2026-11-26 | [CMCT-G: Cross-Modal Continual Unlearning with Modality and Task-Level Guidance](https://arxiv.org/abs/2611.35496)<br><sub>Qian Feng, Wenhu Zhang, Yibo Wu et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/RAIAN08/CMCT-G?style=flat&label=%E2%98%85)](https://github.com/RAIAN08/CMCT-G) |
 | 2026-11-23 | [HOSE: Hierarchical Orthogonal Subspace Erasure for Concept Unlearning in Diffusion Models](https://arxiv.org/abs/2611.30592)<br><sub>Xiaoqi Wei, Li Li, Kejiang Chen et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/sevenqiiu/HOSE?style=flat&label=%E2%98%85)](https://github.com/sevenqiiu/HOSE) |
 | 2026-11-22 | [Compared to What? Calibrating Machine-Unlearning Diagnostics with Present, Absent and Suppressed Anchors](https://arxiv.org/abs/2611.29285)<br><sub>Arsalan Kaleem</sub> | arXiv | [![stars](https://img.shields.io/github/stars/ArsalanKaleem/unlearning-audit?style=flat&label=%E2%98%85)](https://github.com/ArsalanKaleem/unlearning-audit) |
 | 2026-11-11 | [Shared-Stage Scar-Native Neural Architecture (ScarNativeLM v6.0) and PointScarFlow v1.0: Chunkwise WY Widrow-Hoff Pretraining, Dual-Tier SCache O(1), Procrustes mos-digest Cartridges with 0x00 Document GDPR Unlearning, and Continuous 3D Optimal-Transport Flow](https://doi.org/10.5281/zenodo.24144512)<br><sub>Julio Cesar Reis Filho</sub> | Zenodo | [![stars](https://img.shields.io/github/stars/byte-od/mixture-of-scars?style=flat&label=%E2%98%85)](https://github.com/byte-od/mixture-of-scars) |
@@ -208,8 +210,6 @@ Removing the influence of specific data from trained models: exact and approxima
 | 2025-02-20 | [UPCORE: Utility-Preserving Coreset Selection for Balanced Unlearning](https://openreview.net/forum?id=jPNYBXEMEo)<br><sub>Vaidehi Patil, Elias Stengel-Eskin, Mohit Bansal</sub> | ICLR 2026 (submission) | [![stars](https://img.shields.io/github/stars/Vaidehi99/UPCORE?style=flat&label=%E2%98%85)](https://github.com/Vaidehi99/UPCORE) |
 | 2025-02-16 | [ReLearn: Unlearning via Learning for Large Language Models](https://openreview.net/forum?id=7bUEamW8k4)<br><sub>Haoming Xu, Ningyuan Zhao, Liming Yang et al.</sub> | ACL 2025 | [![stars](https://img.shields.io/github/stars/zjunlp/unlearn?style=flat&label=%E2%98%85)](https://github.com/zjunlp/unlearn) |
 | 2025-02-16 | [MMUNLEARNER: Reformulating Multimodal Machine Unlearning in the Era of Multimodal Large Language Models](https://doi.org/10.18653/v1/2025.findings-acl.375)<br><sub>Jiahao Huo, Yibo Yan, Xu Zheng et al.</sub> | Findings of ACL 2022 | [![stars](https://img.shields.io/github/stars/Z1zs/MMUnlearner?style=flat&label=%E2%98%85)](https://github.com/Z1zs/MMUnlearner) |
-| 2025-02-11 | [Knowledge Swapping via Learning and Unlearning](https://proceedings.mlr.press/v267/xing25a.html)<br><sub>Mingyu Xing, Lechao Cheng, Shengeng Tang et al.</sub> | ICML 2025 | [![stars](https://img.shields.io/github/stars/xingmingyu123456/KnowledgeSwapping?style=flat&label=%E2%98%85)](https://github.com/xingmingyu123456/KnowledgeSwapping) |
-| 2025-02-07 | [Towards LLM Unlearning Resilient to Relearning Attacks: A Sharpness-Aware Minimization Perspective and Beyond](https://proceedings.mlr.press/v267/fan25e.html)<br><sub>Chongyu Fan, Jinghan Jia, Yihua Zhang et al.</sub> | ICML 2025 | [![stars](https://img.shields.io/github/stars/OPTML-Group/Unlearn-Smooth?style=flat&label=%E2%98%85)](https://github.com/OPTML-Group/Unlearn-Smooth) |
 
 ---
 
