@@ -2,7 +2,7 @@
 
 Removing the influence of specific data from trained models: exact and approximate unlearning, evaluation and LLM unlearning.
 
-**373 papers with code** out of 3,933 indexed · updated **December 02, 2026** · **[Browse and search all papers →](https://mtuann.github.io/papers/?topic=unlearning)**
+**376 papers with code** out of 3,953 indexed · updated **December 07, 2026** · **[Browse and search all papers →](https://mtuann.github.io/papers/?topic=unlearning)**
 
 **More lists:** [LLM Serving](https://github.com/mtuann/llm-serving-papers) · [RAG](https://github.com/mtuann/rag-papers) · [Agent CDN](https://github.com/mtuann/agent-cdn-papers) · [Backdoor Learning](https://github.com/mtuann/backdoor-ai-resources) · [Federated Learning](https://github.com/mtuann/federated-learning-updated-papers)
 
@@ -10,6 +10,9 @@ Removing the influence of specific data from trained models: exact and approxima
 
 | Date | Paper | Venue | Code |
 |---|---|---|---|
+| 2026-12-05 | [Control-Theoretic Machine Unlearning for Aerial Vehicle Classification: Signed Actuation and Constraint Semantics for Target-Specified Forgetting](https://doi.org/10.5281/zenodo.24869970)<br><sub>Sinan Atıcı, Gürkan Tuna</sub> | Zenodo | [![stars](https://img.shields.io/github/stars/SinanAtici97/control-theoretic-unlearning?style=flat&label=%E2%98%85)](https://github.com/SinanAtici97/control-theoretic-unlearning) |
+| 2026-12-02 | [SCULPT: Selective Consensus Unlearning via Layer-Scaled Pooled Task-Vectors for Trustworthy Vision Transformers](https://arxiv.org/abs/2612.04689)<br><sub>Martinus Grady Naftali, Rajshree Rai, Duy Cao et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/mgradyn/SCULPT?style=flat&label=%E2%98%85)](https://github.com/mgradyn/SCULPT) |
+| 2026-12-02 | [Data for: Unlearnable phases of matter](https://doi.org/10.5281/zenodo.24761645)<br><sub>Tarun Advaith Kumar, Yijian Zou, Amir-Reza Negari et al.</sub> | Zenodo | [![stars](https://img.shields.io/github/stars/Tarun-AK/nqsWeight?style=flat&label=%E2%98%85)](https://github.com/Tarun-AK/nqsWeight) |
 | 2026-11-30 | [One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models](https://arxiv.org/abs/2612.00112)<br><sub>Łukasz Lenkiewicz, Wojciech Gromski, Kamil Rafał Deja et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/genwro-ai/ring?style=flat&label=%E2%98%85)](https://github.com/genwro-ai/ring) |
 | 2026-11-26 | [CMCT-G: Cross-Modal Continual Unlearning with Modality and Task-Level Guidance](https://arxiv.org/abs/2611.35496)<br><sub>Qian Feng, Wenhu Zhang, Yibo Wu et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/RAIAN08/CMCT-G?style=flat&label=%E2%98%85)](https://github.com/RAIAN08/CMCT-G) |
 | 2026-11-23 | [HOSE: Hierarchical Orthogonal Subspace Erasure for Concept Unlearning in Diffusion Models](https://arxiv.org/abs/2611.30592)<br><sub>Xiaoqi Wei, Li Li, Kejiang Chen et al.</sub> | arXiv | [![stars](https://img.shields.io/github/stars/sevenqiiu/HOSE?style=flat&label=%E2%98%85)](https://github.com/sevenqiiu/HOSE) |
@@ -207,9 +210,6 @@ Removing the influence of specific data from trained models: exact and approxima
 | 2025-03-12 | [Group-robust Machine Unlearning](https://openreview.net/forum?id=TVCP1c7g8W)<br><sub>Thomas De Min, Subhankar Roy, Stéphane Lathuilière et al.</sub> | Trans. Mach. Learn. Res. 2025 | [![stars](https://img.shields.io/github/stars/tdemin16/group-robust_machine_unlearning?style=flat&label=%E2%98%85)](https://github.com/tdemin16/group-robust_machine_unlearning) |
 | 2025-03-05 | [AegisLLM: Scaling Agentic Systems for Self-Reflective Defense in LLM Security](https://openreview.net/forum?id=SeQqnw5eNj)<br><sub>Zikui Cai, Shayan Shabihi, Bang An et al.</sub> | ICLR 2026 (submission) | [![stars](https://img.shields.io/github/stars/zikuicai/agentic-safety?style=flat&label=%E2%98%85)](https://github.com/zikuicai/agentic-safety) |
 | 2025-02-26 | [Identify Backdoored Model in Federated Learning via Individual Unlearning](https://doi.org/10.1109/WACV61041.2025.00773)<br><sub>Jiahao Xu, Zikai Zhang, Rui Hu</sub> | WACV 2022 | [![stars](https://img.shields.io/github/stars/JiiahaoXU/MASA?style=flat&label=%E2%98%85)](https://github.com/JiiahaoXU/MASA) |
-| 2025-02-20 | [UPCORE: Utility-Preserving Coreset Selection for Balanced Unlearning](https://openreview.net/forum?id=jPNYBXEMEo)<br><sub>Vaidehi Patil, Elias Stengel-Eskin, Mohit Bansal</sub> | ICLR 2026 (submission) | [![stars](https://img.shields.io/github/stars/Vaidehi99/UPCORE?style=flat&label=%E2%98%85)](https://github.com/Vaidehi99/UPCORE) |
-| 2025-02-16 | [ReLearn: Unlearning via Learning for Large Language Models](https://openreview.net/forum?id=7bUEamW8k4)<br><sub>Haoming Xu, Ningyuan Zhao, Liming Yang et al.</sub> | ACL 2025 | [![stars](https://img.shields.io/github/stars/zjunlp/unlearn?style=flat&label=%E2%98%85)](https://github.com/zjunlp/unlearn) |
-| 2025-02-16 | [MMUNLEARNER: Reformulating Multimodal Machine Unlearning in the Era of Multimodal Large Language Models](https://doi.org/10.18653/v1/2025.findings-acl.375)<br><sub>Jiahao Huo, Yibo Yan, Xu Zheng et al.</sub> | Findings of ACL 2022 | [![stars](https://img.shields.io/github/stars/Z1zs/MMUnlearner?style=flat&label=%E2%98%85)](https://github.com/Z1zs/MMUnlearner) |
 
 ---
 
